@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&height=120&color=0:111827,100:c2410c&text=Priyam%20More&fontColor=ffffff&fontSize=44&fontAlignY=55" width="100%" alt="Priyam More" />
-
 I build React Native apps with native Swift and Kotlin video code, and the Node.js servers they upload to.
 Software Engineering Intern at [MIE](https://www.mieweb.com/) · M.S. CS, Purdue Fort Wayne · open to full-time roles in the US.
 
